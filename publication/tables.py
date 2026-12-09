@@ -224,7 +224,9 @@ def calculate(read, locate, inputs):
         scale = 1000 if key.endswith("_mwh") else 1
         base, rsor = (mc[p + key] * scale for p in ("base_", "rsor_"))
         delta = rsor - base
-        stats[key] = [base.mean(), rsor.mean(), delta.mean(), delta.min(), delta.max()]
+        # The two raw MWh series above have been converted to kWh for Table 13.
+        row_label = key.removesuffix("_mwh") + "_kwh" if key.endswith("_mwh") else key
+        stats[row_label] = [base.mean(), rsor.mean(), delta.mean(), delta.min(), delta.max()]
     t[13] = pd.DataFrame.from_dict(
         stats,
         orient="index",
