@@ -1,0 +1,64 @@
+{
+  "table13_cells": 30,
+  "table13_matching": 30,
+  "replay_key_counts": {
+    "both": 1104
+  },
+  "cases": {
+    "archive": {
+      "pairs": 100,
+      "pv_up_q_down": 100,
+      "losses_increased": 38,
+      "losses_decreased": 62,
+      "peak_increased": 53,
+      "peak_decreased": 47,
+      "upper_voltage_days": 0,
+      "thermal_overload_days": 0,
+      "near_thermal_by_method": {
+        "base": 45,
+        "rsor": 52
+      },
+      "max_loading_by_method": {
+        "base": 99.99998734214564,
+        "rsor": 99.99999701267464
+      },
+      "min_voltage_headroom_pu": 2.4908985984950505e-10,
+      "replays": 1104,
+      "failed": 0,
+      "replay_overvoltage": 0,
+      "replay_overcurrent": 0,
+      "max_abs_replay_minus_daily_pu": 1.266680094147432e-10
+    },
+    "fresh": {
+      "pairs": 100,
+      "pv_up_q_down": 100,
+      "losses_increased": 38,
+      "losses_decreased": 62,
+      "peak_increased": 53,
+      "peak_decreased": 47,
+      "upper_voltage_days": 0,
+      "thermal_overload_days": 0,
+      "near_thermal_by_method": {
+        "base": 45,
+        "rsor": 52
+      },
+      "max_loading_by_method": {
+        "base": 99.999987342581,
+        "rsor": 99.99999700023486
+      },
+      "min_voltage_headroom_pu": 2.55540921756392e-10,
+      "replays": 1104,
+      "failed": 0,
+      "replay_overvoltage": 0,
+      "replay_overcurrent": 0,
+      "max_abs_replay_minus_daily_pu": 1.2667222826223679e-10
+    }
+  },
+  "max_abs_point_difference": {
+    "PV_kazanci_kWh_fark": 6.71763977777573e-07,
+    "Q_azalmasi_kvarh_fark": 5.580399147220305e-07,
+    "PV_carpani_fark": 2.220446049250313e-16
+  },
+  "max_abs_daily_voltage_difference_pu": 3.6437031170066803e-10,
+  "max_abs_daily_loading_difference_pp": 4.443571839374272e-07
+}

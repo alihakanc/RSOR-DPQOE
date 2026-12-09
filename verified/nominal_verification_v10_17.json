@@ -1,0 +1,22 @@
+{
+  "base": {
+    "house_steps": 7200,
+    "max_active_oe_excess_kw": 6.6625163164246715e-09,
+    "max_inverter_excess_kva": 9.009726298359055e-10,
+    "max_battery_energy_error_kwh": 5.551115123125783e-16,
+    "max_pv_balance_error_kw": 0.0,
+    "max_terminal_balance_error_kw": 6.775948691029043e-09,
+    "max_lv_voltage_pu": 1.0499999499348696,
+    "max_line_loading_pct": 95.75024219138182
+  },
+  "rsor": {
+    "house_steps": 7200,
+    "max_active_oe_excess_kw": 7.3940675804351486e-09,
+    "max_inverter_excess_kva": 8.426352948731619e-10,
+    "max_battery_energy_error_kwh": 5.551115123125783e-16,
+    "max_pv_balance_error_kw": 0.0,
+    "max_terminal_balance_error_kw": 7.888839803626979e-09,
+    "max_lv_voltage_pu": 1.0499999988816688,
+    "max_line_loading_pct": 97.35888924490382
+  }
+}

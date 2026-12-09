@@ -1,0 +1,13 @@
+{
+  "steps_per_sample": 144,
+  "paired_samples": 100,
+  "tight_replay_points": 1104,
+  "failed_replays": 0,
+  "tight_solver_tolerance": 1e-11,
+  "raw_voltage_limit_pu": 1.05,
+  "voltage_reporting_limit_pu": 1.050001,
+  "replay_voltage_screen_pu": 1.049995,
+  "replay_loading_screen_pct": 99.9,
+  "additional_selection": "daily voltage and current peaks for both methods",
+  "paired_samples_with_used_pv_gain_and_q_reduction": 100
+}

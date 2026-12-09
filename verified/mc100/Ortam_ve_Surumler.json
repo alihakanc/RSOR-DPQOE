@@ -1,0 +1,33 @@
+{
+  "zip_sha256": "349e915bf56c01c43d8a4f28387731619e4417d46158cd4622cda0e599b32ca6",
+  "model_source_sha256": "464447218aea4f077284db72ee9f8afac666a611675a876499abcb8a579db47a",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.11.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.0",
+    "matplotlib": "3.11.2",
+    "OpenDSSDirect.py": "0.9.4",
+    "dss-python": "0.15.7",
+    "dss-python-backend": "0.14.5"
+  },
+  "archive_environment": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.2",
+      "matplotlib": "3.10.3",
+      "OpenDSSDirect.py": "0.9.4",
+      "dss-python": "0.15.7",
+      "scipy": "1.12.0",
+      "pvlib": "0.14.0"
+    },
+    "opendss": "DSS C-API Library version 0.14.5 revision 87d85c2622c8281b92255335bc7c09b11191b21d based on OpenDSS SVN 3723 [FPC 3.2.2] (64-bit build) MVMULT INCREMENTAL_Y CONTEXT_API PM 20240329033747; License Status: Open \nDSS-Python version: 0.15.7\nOpenDSSDirect.py version: 0.9.4",
+    "simulation_interval_minutes": 10,
+    "power_flow_tolerance": 1e-09,
+    "max_iterations": 100,
+    "frequency_hz": 50,
+    "nominal_analysis_loop": "sequential"
+  }
+}

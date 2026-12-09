@@ -1,0 +1,13 @@
+method,behavior,evaluations,converged,overvoltage_exact,overvoltage_reporting,thermal_overload,max_voltage_excess_pu,max_thermal_excess_points
+base,T0_reference,12,12,0,0,0,0.0,0
+base,T1_high_p_zero_q,12,12,8,8,0,0.003800120305399002,0
+base,T2_high_p_high_q,12,12,0,0,0,0.0,0
+base,T3_random,2400,2400,0,0,0,0.0,0
+base,T4_phase_high_p,36,36,21,21,0,0.014499393651588033,0
+base,T5_mixed,12,12,2,2,0,0.002554504414626013,0
+rsor,T0_reference,12,12,0,0,0,0.0,0
+rsor,T1_high_p_zero_q,12,12,8,8,0,0.004044758816598382,0
+rsor,T2_high_p_high_q,12,12,0,0,0,0.0,0
+rsor,T3_random,2400,2400,0,0,0,0.0,0
+rsor,T4_phase_high_p,36,36,23,23,0,0.014845594030308273,0
+rsor,T5_mixed,12,12,2,2,0,0.004259942593763277,0

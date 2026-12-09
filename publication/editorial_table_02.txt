@@ -1,0 +1,15 @@
+Table 2: Algorithmic workflow for a time interval.
+
+       Step   Operation
+        1     Apply load, PV availability and pre-step SOC; determine physical phases and intended
+              exports.
+        2     For RSOR, evaluate the E–R–B score at intended export with zero inverter Q. Establish
+              Q access (full, uniform or selective).
+        3     At the zero-candidate-export reference, perturb P and Q separately; allocate VSOR and
+              CSOR limits.
+        4     Fix full intended exporters and recalculate limits for remaining candidates with local re-
+              active demand retained.
+        5     Apply the common PV–BESS dispatch including OE, inverter, power-factor and SOC
+              constraints.
+        6     Solve the nonlinear feeder; jointly tighten P/Q if required, always using pre-step SOC.
+        7     Record actual dispatch, limits, energy balances and network metrics. Advance SOC once.

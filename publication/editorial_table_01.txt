@@ -1,0 +1,20 @@
+Table 1: Positioning of RSOR-DPQOE relative to closely related approaches.
+
+      Approach                     Main contribution                    Distinction from the present
+                                                                        study
+      Zabihinia Gerdroodbari       Dynamic voltage/current P–Q          Baseline structure; selective E–
+      et al. [33]                  limits with PV–BESS control          R–B Q access is not the central
+                                                                        allocation objective.
+      Gao et al. [34]              Convex P–Q polygons, propor-         Formal equitable envelope con-
+                                   tional equitableness and coordi-     struction rather than reactive-
+                                   nated network devices                support suitability scoring.
+      Fair DER control [18, 17]    Distribution of voltage-control      Primarily control and burden al-
+                                   and curtailment burden               location rather than the present
+                                                                        pre-dispatch Q-access policy.
+      Robust DOE [32, 31]          Uncertainty-aware feasibility        Addresses robustness; the present
+                                                                        method verifies a specified joint
+                                                                        dispatch.
+      RSOR-DPQOE                   Effectiveness, responsibility and    Selective Q access, assessed
+                                   operating-burden scores              against uniform access and with
+                                                                        explicit joint-decision limita-
+                                                                        tions.

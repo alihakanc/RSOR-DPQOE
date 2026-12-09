@@ -1,0 +1,15 @@
+,max_abs_difference,tolerance,within_tolerance
+pv_factor,0.0,1e-07,True
+load_factor,0.0,1e-07,True
+base_pv_used_mwh,1.6495138588368263e-10,1e-07,True
+base_pv_bess_ac_mwh,2.9696689551883537e-10,1e-07,True
+base_q_absorption_kvarh,1.1695578905346338e-07,1e-05,True
+base_net_export_kwh,2.4790506358840503e-07,1e-07,False
+base_active_losses_kwh,1.5586806512146723e-08,1e-07,True
+base_peak_loading_pct,3.745364267615514e-07,1e-07,False
+rsor_pv_used_mwh,6.91963819576813e-10,1e-07,True
+rsor_pv_bess_ac_mwh,7.146556679771265e-10,1e-07,True
+rsor_q_absorption_kvarh,5.342580209344305e-07,1e-05,True
+rsor_net_export_kwh,7.089605560395285e-07,1e-07,False
+rsor_active_losses_kwh,5.138496561585271e-08,1e-07,True
+rsor_peak_loading_pct,4.443571839374272e-07,1e-07,False

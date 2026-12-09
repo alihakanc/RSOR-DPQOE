@@ -1,0 +1,296 @@
+\begin{figure}[t]
+\centering
+\resizebox{0.9\linewidth}{!}{%
+\begin{tikzpicture}[
+    font=\small,
+    >=Latex,
+    line cap=round,
+    line join=round,
+    axis/.style={->,black,line width=1pt},
+    leader/.style={line width=.65pt},
+    factor/.style={
+        draw,
+        rounded corners=3pt,
+        minimum width=42mm,
+        minimum height=13mm,
+        inner sep=3pt,
+        align=center,
+        line width=.8pt,
+        font=\footnotesize
+    }
+]
+
+% =================================================
+% COLOR DEFINITIONS
+% =================================================
+
+\definecolor{vsorblue}{RGB}{35,92,150}
+\definecolor{csorpurple}{RGB}{119,65,145}
+\definecolor{rsorgreen}{RGB}{12,100,83}
+\definecolor{rsororange}{RGB}{202,105,35}
+
+% =================================================
+% PHYSICAL CAPABILITY
+% =================================================
+
+\fill[gray!12]
+    (0,0) -- (0,5.40) -- (5.40,5.40)
+    .. controls (8.65,5.40) and (11.65,3.15)
+    .. (12.25,0) -- cycle;
+
+\draw[gray!60,line width=1pt]
+    (0,5.40) -- (5.40,5.40)
+    .. controls (8.65,5.40) and (11.65,3.15)
+    .. (12.25,0);
+
+% =================================================
+% BASE-DPQOE CANDIDATE REGION
+% =================================================
+
+\fill[vsorblue!16]
+    (0,0) -- (0,2.10) -- (4.05,4.45)
+    .. controls (5.80,5.25) and (8.10,4.95)
+    .. (9.70,3.40)
+    .. controls (10.65,2.45) and (11.10,1.15)
+    .. (11.45,0) -- cycle;
+
+% =================================================
+% RSOR-DPQOE CANDIDATE REGION
+% =================================================
+
+\begin{scope}
+    \clip (0,0) rectangle (7.60,8.30);
+
+    \fill[rsorgreen!27]
+        (0,0) -- (0,2.10) -- (4.05,4.45)
+        .. controls (5.80,5.25) and (8.10,4.95)
+        .. (9.70,3.40)
+        .. controls (10.65,2.45) and (11.10,1.15)
+        .. (11.45,0) -- cycle;
+\end{scope}
+
+% =================================================
+% VSOR AND CSOR CONSTRAINTS
+% =================================================
+
+\draw[vsorblue,line width=1.25pt]
+    (0,2.10) -- (9.00,7.32);
+
+\draw[csorpurple,line width=1.25pt]
+    (0,3.05)
+    .. controls (1.55,3.65) and (3.00,4.10)
+    .. (4.05,4.45)
+    .. controls (5.80,5.25) and (8.10,4.95)
+    .. (9.70,3.40)
+    .. controls (10.65,2.45) and (11.10,1.15)
+    .. (11.45,0);
+
+% =================================================
+% RSOR-DPQOE BOUNDARY
+% =================================================
+
+\begin{scope}
+    \clip (0,0) rectangle (7.60,8.30);
+
+    \draw[rsorgreen,line width=1.35pt]
+        (0,2.10) -- (4.05,4.45)
+        .. controls (5.80,5.25) and (8.10,4.95)
+        .. (9.70,3.40)
+        .. controls (10.65,2.45) and (11.10,1.15)
+        .. (11.45,0);
+\end{scope}
+
+% =================================================
+% SELECTIVE REACTIVE-POWER ACCESS LIMIT
+% =================================================
+
+\draw[rsororange,densely dashed,line width=1.2pt]
+    (7.60,0) -- (7.60,5.65);
+
+% =================================================
+% P-Q AXES
+% =================================================
+
+\draw[axis] (0,0) -- (13.25,0)
+    node[right,font=\normalsize]
+    {$q_{i,t}$};
+
+\draw[axis] (0,0) -- (0,8.10)
+    node[above,font=\normalsize]
+    {$P_{i,t}^{\mathrm{net}}$};
+
+\node[below left] at (0,0) {$0$};
+
+\draw[rsororange,line width=.9pt]
+    (7.60,-.09) -- (7.60,.09);
+
+\node[below,rsororange,font=\footnotesize]
+    at (7.60,-.12)
+    {$q_{i,t}^{*}$};
+
+\draw[gray!75,line width=.8pt]
+    (12.25,-.09) -- (12.25,.09);
+
+\node[below,gray!75!black,font=\footnotesize]
+    at (12.25,-.12)
+    {$\bar q_{i,t}^{\mathrm{cap}}$};
+
+% =================================================
+% VSOR ANNOTATION
+% =================================================
+
+\node[vsorblue,align=center]
+    at (2.00,6.35)
+    {\textbf{VSOR constraint}};
+
+\draw[leader,vsorblue]
+    (2.00,6.15) -- (2.00,5.95)
+    -- (3.25,3.99);
+
+\fill[vsorblue]
+    (3.25,3.99) circle (1.5pt);
+
+% =================================================
+% CSOR ANNOTATION
+% =================================================
+
+\node[csorpurple,anchor=west]
+    at (10.90,4.65)
+    {\textbf{CSOR constraint}};
+
+\draw[leader,csorpurple]
+    (10.70,4.65) -- (10.30,4.65)
+    -- (9.45,3.63);
+
+\fill[csorpurple]
+    (9.45,3.63) circle (1.5pt);
+
+% =================================================
+% PHYSICAL CAPABILITY ANNOTATION
+% =================================================
+
+\node[gray!75!black,anchor=west,font=\footnotesize]
+    at (10.90,6.10)
+    {Physical capability};
+
+\draw[leader,gray!70]
+    (10.70,6.10) -- (10.20,6.10)
+    -- (9.10,4.50);
+
+% =================================================
+% BASE-DPQOE LABEL
+% =================================================
+
+\node[
+    text=vsorblue,
+    align=center,
+    font=\footnotesize\bfseries
+] at (9.10,1.80)
+    {Base-DPQOE\\
+     candidate region};
+
+% =================================================
+% RSOR-DPQOE LABEL
+% =================================================
+
+\node[
+    text=rsorgreen,
+    align=center,
+    font=\small\bfseries
+] at (3.80,1.15)
+    {RSOR-DPQOE\\
+     candidate operating region};
+
+% =================================================
+% REFERENCE DISPATCH
+% =================================================
+
+\filldraw[
+    fill=rsorgreen,
+    draw=white,
+    line width=.8pt
+] (5.70,3.65) circle (2.7pt);
+
+\draw[leader,rsorgreen]
+    (5.70,3.65) -- (5.10,2.85)
+    -- (4.65,2.85);
+
+\node[
+    align=center,
+    font=\footnotesize
+] at (3.05,2.80)
+    {Reference dispatch\\
+     (OpenDSS verification)};
+
+% =================================================
+% RSOR RESHAPING
+% =================================================
+
+\node[
+    draw=rsororange!80,
+    rounded corners=3pt,
+    fill=rsororange!3,
+    inner xsep=7pt,
+    inner ysep=5pt,
+    text=rsororange,
+    align=center,
+    font=\footnotesize
+] (reshape) at (5.10,7.35)
+    {\textbf{RSOR reshaping}\\[1mm]
+     $q_{i,t}^{*}
+      =\kappa_{i,t}
+       \bar q_{i,t}^{\mathrm{cap}}$};
+
+\draw[->,rsororange,line width=.85pt]
+    (reshape.south east)
+    -- (7.60,6.70)
+    -- (7.60,5.65);
+
+% =================================================
+% E--R--B FACTORS
+% =================================================
+
+\node[
+    factor,
+    draw=rsorgreen,
+    fill=rsorgreen!4
+] (E) at (1.85,-1.65)
+    {{\Large\bfseries\color{rsorgreen}$E$}\\[1mm]
+     Technical effectiveness};
+
+\node[
+    factor,
+    draw=vsorblue,
+    fill=vsorblue!4
+] (R) at (6.65,-1.65)
+    {{\Large\bfseries\color{vsorblue}$R$}\\[1mm]
+     Export responsibility};
+
+\node[
+    factor,
+    draw=rsororange,
+    fill=rsororange!4
+] (B) at (11.45,-1.65)
+    {{\Large\bfseries\color{rsororange}$B$}\\[1mm]
+     Operating burden};
+
+% =================================================
+% E--R--B INTEGRATION
+% =================================================
+
+\node[
+    align=center,
+    font=\small,
+    text=black!85
+] at (6.65,-2.85)
+    {$\left(E_{i,t},R_{i,t},B_{i,t}\right)
+      \longrightarrow
+      \kappa_{i,t}
+      \longrightarrow
+      q_{i,t}^{*}$};
+
+\end{tikzpicture}%
+}
+\caption{RSOR-based reshaping of dynamic P--Q operating envelopes. The selective reactive-power access limit is established before the conditional active-power limits are recalculated; the shaded regions illustrate the access restriction rather than the exact recalculated envelopes.}
+\label{fig:rsor_dpqoe_region}
+\end{figure}

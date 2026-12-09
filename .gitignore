@@ -1,0 +1,11 @@
+__pycache__/
+.DS_Store
+.venv/
+.mpl/
+.cache/
+results*/
+outputs_pqoe_*/
+smoke_validation_v10_17/
+.article_pipeline.lock
+v10_17_article_pipeline_status.json
+critical_replayed.csv

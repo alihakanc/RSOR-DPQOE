@@ -1,0 +1,13 @@
+figure,manuscript_source,pdf_asset,png_preview,latex_label
+1,figures/framework.pdf,figures/framework.pdf,figures/framework.png,fig:rsor_dpqoe_framework
+2,figure_02_as_typeset.tex,figures/region.pdf,figures/region.png,fig:rsor_dpqoe_region
+3,figures/feeder_topology_pv_bess_v17.pdf,figures/feeder_topology_pv_bess_v17.pdf,figures/feeder_topology_pv_bess_v17.png,fig:feeder_topology
+4,figures/voltage_profiles_four_methods_v17.pdf,figures/voltage_profiles_four_methods_v17.pdf,figures/voltage_profiles_four_methods_v17.png,fig:voltage_profiles
+5,figures/deterministic.pdf,figures/deterministic.pdf,figures/deterministic.png,fig:deterministic_improvement
+6,figures/ablation_pareto.pdf,figures/ablation_pareto.pdf,figures/ablation_pareto.png,fig:ablation_tradeoff
+7,figures/uniform_q.pdf,figures/uniform_q.pdf,figures/uniform_q.png,fig:uniform
+8,figures/scenario.pdf,figures/scenario.pdf,figures/scenario.png,fig:scenario_robustness
+9,figures/pv_bess_voltage_isolation_v17.pdf,figures/pv_bess_voltage_isolation_v17.pdf,figures/pv_bess_voltage_isolation_v17.png,fig:pv_bess
+10,figures/prosumer.pdf,figures/prosumer.pdf,figures/prosumer.png,fig:prosumer_outcome_map
+11,figures/mc_paired_pv_q_changes_v17.pdf,figures/mc_paired_pv_q_changes_v17.pdf,figures/mc_paired_pv_q_changes_v17.png,fig:mc_pairs
+12,figures/mc_all_lv_security_and_replay_v17.pdf,figures/mc_all_lv_security_and_replay_v17.pdf,figures/mc_all_lv_security_and_replay_v17.png,fig:full_mc_security_cloud

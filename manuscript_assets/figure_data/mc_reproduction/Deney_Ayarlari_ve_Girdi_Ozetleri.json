@@ -1,0 +1,181 @@
+{
+  "model_version": "10.17",
+  "seed": 13013,
+  "sampling": "lhs",
+  "samples": 100,
+  "steps": 144,
+  "methods": [
+    "base",
+    "rsor"
+  ],
+  "config": {
+    "download": false,
+    "n_steps": 144,
+    "dt_hours": 0.16666666666666666,
+    "v_max_pu": 1.05,
+    "pf_min": 0.9,
+    "k_bess": 0.1,
+    "soc_min": 0.2,
+    "soc_max": 0.9,
+    "soc0": 0.2,
+    "eta_c": 0.95,
+    "eta_d": 0.95,
+    "fixed_limit_kw": 1.99,
+    "load_profile_csv": null,
+    "pv_scale": 0.94,
+    "load_scale": 1.0,
+    "pv_penetration_fraction": 1.0,
+    "source_pu": 0.994,
+    "line_norm_amps": null,
+    "allow_uniform_line_ampacity": false,
+    "strict_ampacity_validation": true,
+    "bisection_iters": 8,
+    "calib_voltage_gain": 1.0,
+    "oe_sensitivity_delta_kw": 0.25,
+    "oe_voltage_safety_margin_pu": 0.001,
+    "oe_max_export_multiplier": 1.1,
+    "csor_sens_threshold_pct_per_kw": 0.05,
+    "csor_water_filling": true,
+    "vsor_progressive_filling": true,
+    "rsor_relief_physical_phase": true,
+    "rsor_enable": true,
+    "rsor_delta_kvar": 0.25,
+    "rsor_rei_ref": 0.1,
+    "rsor_q_min_factor": 0.25,
+    "rsor_score_normalization": "percentile",
+    "rsor_score_percentile": 75.0,
+    "rsor_voltage_activation_margin_pu": 0.012,
+    "rsor_near_critical_band_pu": 0.035,
+    "rsor_current_weight": 0.55,
+    "rsor_loss_weight": 0.15,
+    "rsor_inverter_weight": 0.3,
+    "rsor_responsibility_mode": "hybrid",
+    "rsor_responsibility_cap": 2.5,
+    "rsor_ablation_mode": "full",
+    "rsor_responsibility_exponent": 1.0,
+    "rsor_effectiveness_exponent": 1.0,
+    "rsor_burden_exponent": 2.0,
+    "rsor_responsibility_gain": 1.0,
+    "rsor_burden_gain": 1.0,
+    "fairness_memory_enable": false,
+    "fairness_beta": 0.6,
+    "fairness_curtailment_weight": 1.0,
+    "fairness_q_support_weight": 0.6,
+    "fairness_inverter_occupation_weight": 0.4,
+    "oe_global_shrink_enable": true,
+    "oe_global_shrink_iters": 7,
+    "oe_global_shrink_mode": "phase",
+    "oe_security_voltage_tol_pu": 0.0,
+    "oe_security_loading_tol_pct": 0.0,
+    "pv_profile_label": "Eskisehir pvlib clear-sky 2022-03-21",
+    "robust_bisection_oe": true,
+    "paper_time_axis_start_hour": 6.0,
+    "oe_boundary_house": "40A",
+    "oe_boundary_hours": [
+      10.0,
+      12.0,
+      14.0,
+      16.0
+    ],
+    "oe_boundary_q_min_kvar": -9.5,
+    "oe_boundary_q_max_kvar": 9.5,
+    "oe_boundary_q_points": 69,
+    "oe_boundary_bisection_iters": 9,
+    "fig11_hours": [
+      9.0,
+      9.333333,
+      9.666667,
+      10.0,
+      10.333333,
+      10.666667,
+      11.0,
+      11.333333,
+      11.666667,
+      12.0,
+      12.333333,
+      12.666667,
+      13.0,
+      13.333333,
+      13.666667,
+      14.0,
+      14.333333,
+      14.666667,
+      15.0,
+      15.333333,
+      15.666667,
+      16.0
+    ],
+    "fig11_q_slope_min_kw_per_kvar": 0.16,
+    "fig11_q_slope_max_kw_per_kvar": 0.3,
+    "fig11_curve_max_kw": 4.25,
+    "fig11_ymax_kw": 5,
+    "fig13_surplus_ymax_kw": 7,
+    "fig19_q_plot_min_kvar": -0.4,
+    "k_sensitivity_values": [
+      0.1,
+      0.05,
+      0.01
+    ],
+    "run_k_sensitivity": false,
+    "force_paper_load_phases": false,
+    "house_label_mode": "paper",
+    "equivalence_scan": false,
+    "scan_source_pu_values": [
+      0.985,
+      0.99,
+      0.995
+    ],
+    "scan_line_norm_amps_values": [
+      120.0,
+      160.0,
+      200.0,
+      240.0
+    ],
+    "scan_fixed_limit_kw_values": [
+      1.8,
+      2.0,
+      2.25
+    ],
+    "scan_house_label_modes": [
+      "paper",
+      "csv"
+    ],
+    "scan_force_paper_phase_values": [
+      false
+    ],
+    "scan_scenarios": [
+      "unlimited",
+      "fixed"
+    ],
+    "scenarios": [
+      "proposed"
+    ]
+  },
+  "pv_sigma": 0.1,
+  "load_sigma": 0.08,
+  "pv_factor_bounds": [
+    0.75,
+    1.25
+  ],
+  "load_factor_bounds": [
+    0.8,
+    1.2
+  ],
+  "include_penetration": false,
+  "penetration_min": 0.7,
+  "locked_algorithm_profile": {
+    "line_ampacity": "literature cable-type table",
+    "uniform_ampacity_allowed": false,
+    "csor": "per-line/per-phase current phasor with water filling",
+    "vsor_progressive_filling": true,
+    "rsor_physical_phase": true,
+    "thermal_limit_pct": 100.0
+  },
+  "input_hashes": {
+    "model_source": "464447218aea4f077284db72ee9f8afac666a611675a876499abcb8a579db47a",
+    "Master.dss": "4d0dfa7d961033b0bfa17483bba62b5cc15ec5c403891372d15d850537b65870",
+    "house_mapping.csv": "0c0666c6d6d704f702f09c4be6c16efbec4a88e8dda29f81bcb291d1e87966c7",
+    "house_load_profiles_10min.csv": "f50000677d33f5d16f0c4f5e08bfdcf72f6e3aaa93c7f6359d58a169dfae8891",
+    "pv_profile": "d507e01697d507b58adced2c8c5fd86c1eb3a02c201cf34539e0c132d843b621"
+  }
+}

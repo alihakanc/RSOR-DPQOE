@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\caption{Paired Monte Carlo statistics across 100 common PV/load realizations.}
+\label{tab:full_mc_summary}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Metric & Base mean & RSOR mean & Mean $\Delta$ & Min / max $\Delta$ \\
+\midrule
+Utilized PV (kWh) & 1141.17 & 1149.30 & +8.13 & +2.70 / +12.11 \\
+PV--BESS AC (kWh) & 1104.61 & 1112.57 & +7.97 & +2.85 / +11.69 \\
+Q absorption (kvarh) & 278.11 & 246.76 & -31.36 & -33.89 / -23.84 \\
+Net export (kWh) & 587.76 & 595.76 & +8.00 & +3.09 / +11.45 \\
+Losses (kWh) & 32.90 & 32.87 & -0.03 & -0.24 / +0.23 \\
+Peak loading (\%) & 98.25 & 98.61 & +0.36 & -1.44 / +3.09 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{0.96\linewidth}\footnotesize Paired differences are RSOR minus Base. For peak loading, differences are in percentage points.\end{minipage}
+\end{table}

@@ -1,0 +1,15 @@
+,max_abs_difference
+pv_factor,0.0
+load_factor,0.0
+base_pv_used_mwh,2.220446049250313e-16
+base_pv_bess_ac_mwh,2.83071122098022e-10
+base_q_absorption_kvarh,1.1225154139538063e-07
+base_net_export_kwh,5.684341886080801e-13
+base_active_losses_kwh,3.552713678800501e-14
+base_peak_loading_pct,0.0
+rsor_pv_used_mwh,2.220446049250313e-16
+rsor_pv_bess_ac_mwh,2.495683659731185e-10
+rsor_q_absorption_kvarh,1.0680273021534958e-07
+rsor_net_export_kwh,7.958078640513122e-13
+rsor_active_losses_kwh,2.842170943040401e-14
+rsor_peak_loading_pct,0.0

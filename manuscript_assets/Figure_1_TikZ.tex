@@ -1,0 +1,41 @@
+% Preamble: \usepackage{graphicx,tikz,amsmath}
+% \usetikzlibrary{arrows.meta}
+\begin{figure}[!htbp]
+\centering
+\resizebox{0.98\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small,>=Latex,line cap=round,line join=round,
+ block/.style={draw=black!65,fill=gray!7,rounded corners=3pt,minimum width=40mm,minimum height=14mm,align=center,inner sep=4pt,line width=.75pt},
+ pblock/.style={block,draw=blue!55!black,fill=blue!7},
+ flow/.style={->,line width=.8pt,draw=black!80},
+ boundary/.style={draw=black!55,dashed,rounded corners=5pt,line width=.7pt}]
+\definecolor{rsorgreen}{RGB}{22,125,104}
+\definecolor{rsororange}{RGB}{199,140,69}
+\draw[boundary] (0,2.85) rectangle (16.2,8.5);
+\draw[boundary] (0,0) rectangle (16.2,2.5);
+\node[anchor=west,font=\sffamily\bfseries\small] at (.25,8.17){DSO / DNO};
+\node[anchor=west,font=\sffamily\bfseries\small] at (.25,2.18){Prosumers};
+\node[block] (input) at (2.75,6.95){Network and time-step inputs\\PV, load, physical phase, SOC};
+\node[block,draw=rsorgreen,fill=rsorgreen!7] (policy) at (8.0,6.95){Reactive-power access\\Base: $\kappa_i=1$\\RSOR: $E$--$R$--$B\to\kappa_i$};
+\node[block] (alloc) at (13.1,6.95){Two-pass VSOR / CSOR\\progressive allocation\\CWFP and PWOE};
+\node[block] (accept) at (2.75,4.2){Accept coordinated dispatch\\and record OE limits};
+\node[block,minimum width=41mm] (verify) at (8.0,4.2){Three-phase OpenDSS\\convergence and limits\\$V_{\max}\leq1.05$ pu, $L_{\max}\leq100\%$};
+\node[block,draw=rsororange!90!black,fill=rsororange!8] (tight) at (13.1,4.2){Joint $P$--$Q$ tightening\\phase-wise / global\\Pre-step SOC retained};
+\node[pblock] (final) at (2.75,1.0){Accepted $P$--$Q$ output\\Advance SOC once};
+\node[pblock] (trial) at (8.0,1.0){Trial injections\\$(P^{\rm net}_{i,t},Q^{\rm net}_{i,t})$};
+\node[pblock] (ems) at (13.1,1.0){Common local EMS\\PV--BESS--$Q$ dispatch};
+\draw[flow] (input)--(policy);\draw[flow] (policy)--(alloc);
+\draw[flow] (alloc.east)--(15.8,6.95)--(15.8,1.0)--(ems.east);
+\draw[flow] (ems.west)--(trial.east);\draw[flow] (trial.north)--(verify.south);
+\draw[flow] (verify.west)--node[above,font=\scriptsize]{Pass}(accept.east);
+\draw[flow] (verify.east)--node[above,font=\scriptsize]{Fail}(tight.west);
+\node[draw=red!60!black,fill=red!4,rounded corners=2pt,align=center,font=\sffamily\scriptsize,inner sep=3pt] (stop) at (13.1,5.60){No feasible trial: report failure};
+\draw[flow,draw=red!60!black] (tight.north)--(stop.south);
+\draw[flow] (tight.south)--(ems.north);
+\draw[flow] (accept.south)--(final.north);
+\draw[flow,dashed] (final.west)--(-.45,1.0)--(-.45,6.95)--(input.west);
+\node[rotate=90,font=\scriptsize,fill=white,inner sep=2pt] at (-.45,3.8){Next interval};
+\end{tikzpicture}
+}
+\caption{RSOR-DPQOE calculation, coordinated dispatch and nonlinear network verification. A failed tightening search is reported as infeasible.}
+\label{fig:rsor_dpqoe_framework}
+\end{figure}
